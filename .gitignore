@@ -224,7 +224,7 @@ __marimo__/
 
 # Local datasets and generated model checkpoints
 /data/
-/saved_model_checkpoints/
+
 
 # macOS metadata
 .DS_Store
